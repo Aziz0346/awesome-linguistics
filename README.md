@@ -54,6 +54,7 @@ A curated list of anything remotely related to linguistics, sorted in alphabetic
 * [Falko](https://www.linguistik.hu-berlin.de/de/institut/professuren/korpuslinguistik/forschung/falko)
 * [Litkey](https://www.linguistics.ruhr-uni-bochum.de/litkeycorpus/)
 * [OpinionSpam](https://github.com/hdaSprachtechnologie/OpinionSpam)
+* [Pushto Dictionary 1,000-word sample](https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words) - CC BY 4.0 Pashto lexicon sample (Pashto, romanization, English, Urdu, POS) from [Pushto Dictionary](https://pushtodictionary.com/), archived on Zenodo (DOI 10.5281/zenodo.24692597).
 
 ### Resources
 * [Low Resource Languages](https://github.com/RIchardLitt/low-resource-languages) - A list of resources for conservation, development, and documentation of low resource (human) languages.
